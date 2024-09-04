@@ -1,10 +1,4 @@
 
-You will likely get a message like this: 
-
-![Google Drive Error](https://github.com/user-attachments/assets/ed224dc8-9f77-49bc-b959-aa1acae511cd)
-
-It's fine, it's too large for Drive's built-in virus scanner.
-
 Once you download it, double-click the installer, and Windows Defender will probably pop up like this: ![Defender Unkown Publisher](https://github.com/user-attachments/assets/78e10839-d3db-4047-ad6a-656a9fe0dd29)
 
 Click More Info, and then it should look like this: 
